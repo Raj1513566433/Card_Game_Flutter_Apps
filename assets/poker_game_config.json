@@ -1,0 +1,66 @@
+{
+  "game_name": "Texas Hold'em Poker",
+  "players": [
+    { "id": 1, "name": "Player 1", "chips": 1000, "position": "Dealer" },
+    { "id": 2, "name": "Player 2", "chips": 1000, "position": "Small Blind" },
+    { "id": 3, "name": "Player 3", "chips": 1000, "position": "Big Blind" },
+    { "id": 4, "name": "Player 4", "chips": 1000, "position": "Under the Gun" }
+  ],
+  "deck": {
+    "cards": [
+      "2♠", "3♠", "4♠", "5♠", "6♠", "7♠", "8♠", "9♠", "10♠", "J♠", "Q♠", "K♠", "A♠",
+      "2♥", "3♥", "4♥", "5♥", "6♥", "7♥", "8♥", "9♥", "10♥", "J♥", "Q♥", "K♥", "A♥",
+      "2♦", "3♦", "4♦", "5♦", "6♦", "7♦", "8♦", "9♦", "10♦", "J♦", "Q♦", "K♦", "A♦",
+      "2♣", "3♣", "4♣", "5♣", "6♣", "7♣", "8♣", "9♣", "10♣", "J♣", "Q♣", "K♣", "A♣"
+    ],
+    "shuffle": true
+  },
+  "blinds": {
+    "small_blind": 10,
+    "big_blind": 20
+  },
+  "game_phases": [
+    {
+      "phase": "Pre-Flop",
+      "actions": ["Fold", "Call", "Raise"],
+      "cards_dealt": "Each player receives 2 hole cards"
+    },
+    {
+      "phase": "Flop",
+      "community_cards": 3,
+      "actions": ["Check", "Bet", "Fold", "Call", "Raise"]
+    },
+    {
+      "phase": "Turn",
+      "community_cards": 1,
+      "actions": ["Check", "Bet", "Fold", "Call", "Raise"]
+    },
+    {
+      "phase": "River",
+      "community_cards": 1,
+      "actions": ["Check", "Bet", "Fold", "Call", "Raise"]
+    },
+    {
+      "phase": "Showdown",
+      "actions": ["Reveal Cards", "Compare Hands", "Award Pot"]
+    }
+  ],
+  "hand_ranking": [
+    { "rank": 1, "name": "Royal Flush" },
+    { "rank": 2, "name": "Straight Flush" },
+    { "rank": 3, "name": "Four of a Kind" },
+    { "rank": 4, "name": "Full House" },
+    { "rank": 5, "name": "Flush" },
+    { "rank": 6, "name": "Straight" },
+    { "rank": 7, "name": "Three of a Kind" },
+    { "rank": 8, "name": "Two Pair" },
+    { "rank": 9, "name": "One Pair" },
+    { "rank": 10, "name": "High Card" }
+  ],
+  "round_settings": {
+    "dealer_rotates": true,
+    "max_players": 4,
+    "min_players": 2,
+    "starting_chips": 50000000
+  }
+}
